@@ -1,0 +1,2 @@
+# Model fields cross Activity boundaries through Java serialization.
+-keep class vn.edu.vhu.ltdd.a14test.SinhVien { *; }

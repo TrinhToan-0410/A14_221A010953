@@ -1,0 +1,22 @@
+
+Process crashed before executing the test(s):
+java.lang.NoClassDefFoundError: Failed resolution of: Lkotlin/LazyKt;
+	at androidx.test.platform.io.TestDirCalculator.<init>(r8-map-id-02e490922a22f7881a3a34a380033ae0f36f692d0cad5cf84a98a31dea1e0e76:9)
+	at androidx.test.platform.io.FileTestStorage.<init>(r8-map-id-02e490922a22f7881a3a34a380033ae0f36f692d0cad5cf84a98a31dea1e0e76:6)
+	at androidx.test.runner.AndroidJUnitRunner.registerTestStorage(r8-map-id-02e490922a22f7881a3a34a380033ae0f36f692d0cad5cf84a98a31dea1e0e76:36)
+	at androidx.test.runner.AndroidJUnitRunner.onCreate(r8-map-id-02e490922a22f7881a3a34a380033ae0f36f692d0cad5cf84a98a31dea1e0e76:45)
+	at android.app.ActivityThread.handleBindApplication(ActivityThread.java:8354)
+	at android.app.ActivityThread.-$$Nest$mhandleBindApplication(ActivityThread.java:0)
+	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2775)
+	at android.os.Handler.dispatchMessageImpl(Handler.java:142)
+	at android.os.Handler.dispatchMessage(Handler.java:126)
+	at android.os.Looper.loopOnce(Looper.java:295)
+	at android.os.Looper.loop(Looper.java:398)
+	at android.app.ActivityThread.main(ActivityThread.java:9569)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:918)
+Caused by: java.lang.ClassNotFoundException: kotlin.LazyKt
+	... 15 more
+INSTRUMENTATION_RESULT: shortMsg=Process crashed.
+INSTRUMENTATION_CODE: 0

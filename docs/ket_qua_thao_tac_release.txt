@@ -1,0 +1,3 @@
+PASS edit persists after force stop
+PASS delete removes row
+PASS undo restores row

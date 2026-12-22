@@ -1,0 +1,9 @@
+
+vn.edu.vhu.ltdd.a14test.ExampleInstrumentedTest:.
+vn.edu.vhu.ltdd.a14test.FunctionalTest:..
+
+Time: 23.214
+
+OK (3 tests)
+
+

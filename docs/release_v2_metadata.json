@@ -1,0 +1,10 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1",
+  "package": "vn.edu.vhu.ltdd.a14test",
+  "r8": true,
+  "apkBytes": 1355290,
+  "apkSha256": "39cd11295b4fcbdaa7ab15e65971a926da43a3476589ddd542b2a0e8d86ac0a8",
+  "mappingSha256": "8a171852a1f893899a91fa5d454380be399d4d14a1e3fad57cf1965f4d0d0cff",
+  "certificateSha256": "86873a7ae8ae6dc964362323e6e2e3fa8dae54671ade641482a6e2305fa1c50c"
+}

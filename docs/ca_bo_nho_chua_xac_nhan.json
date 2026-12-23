@@ -1,0 +1,12 @@
+{
+  "case": "A14 manual case 8 - storage nearly full",
+  "confirmed": false,
+  "isolatedAvd": "LTDD_A14_Storage",
+  "requestedDataPartition": "1G",
+  "requestedRamMb": 2048,
+  "deviceStatusObserved": "offline",
+  "applicationTestStarted": false,
+  "diskFillAttempted": false,
+  "primaryAvdStorageModified": false,
+  "fixtureProcessStopped": true
+}

@@ -1,0 +1,125 @@
+{
+  "signedRelease": true,
+  "invalidGradeRejected": true,
+  "duplicateStudentRejected": true,
+  "installReplaceSucceeded": true,
+  "baselineRowCount": 4,
+  "allRowsVisible": true,
+  "allVisibleValuesPreserved": true,
+  "before": [
+    {
+      "field": "tvHoTen",
+      "text": "Kiem Thu Da Sua"
+    },
+    {
+      "field": "tvMaLop",
+      "text": "992A010953 · "
+    },
+    {
+      "field": "tvDiem",
+      "text": "8.5"
+    },
+    {
+      "field": "tvHoTen",
+      "text": "Lê Văn C"
+    },
+    {
+      "field": "tvMaLop",
+      "text": "2201234569 · CNTT K23"
+    },
+    {
+      "field": "tvDiem",
+      "text": "9.2"
+    },
+    {
+      "field": "tvHoTen",
+      "text": "Nguyễn Văn A"
+    },
+    {
+      "field": "tvMaLop",
+      "text": "221A010953 · CNTT K22"
+    },
+    {
+      "field": "tvEmail",
+      "text": "a.nv@vhu.edu.vn"
+    },
+    {
+      "field": "tvDiem",
+      "text": "8.5"
+    },
+    {
+      "field": "tvHoTen",
+      "text": "Trần Thị B"
+    },
+    {
+      "field": "tvMaLop",
+      "text": "2201234568 · CNTT K22"
+    },
+    {
+      "field": "tvEmail",
+      "text": "b.tt@vhu.edu.vn"
+    },
+    {
+      "field": "tvDiem",
+      "text": "7.0"
+    }
+  ],
+  "after": [
+    {
+      "field": "tvHoTen",
+      "text": "Kiem Thu Da Sua"
+    },
+    {
+      "field": "tvMaLop",
+      "text": "992A010953 · "
+    },
+    {
+      "field": "tvDiem",
+      "text": "8.5"
+    },
+    {
+      "field": "tvHoTen",
+      "text": "Lê Văn C"
+    },
+    {
+      "field": "tvMaLop",
+      "text": "2201234569 · CNTT K23"
+    },
+    {
+      "field": "tvDiem",
+      "text": "9.2"
+    },
+    {
+      "field": "tvHoTen",
+      "text": "Nguyễn Văn A"
+    },
+    {
+      "field": "tvMaLop",
+      "text": "221A010953 · CNTT K22"
+    },
+    {
+      "field": "tvEmail",
+      "text": "a.nv@vhu.edu.vn"
+    },
+    {
+      "field": "tvDiem",
+      "text": "8.5"
+    },
+    {
+      "field": "tvHoTen",
+      "text": "Trần Thị B"
+    },
+    {
+      "field": "tvMaLop",
+      "text": "2201234568 · CNTT K22"
+    },
+    {
+      "field": "tvEmail",
+      "text": "b.tt@vhu.edu.vn"
+    },
+    {
+      "field": "tvDiem",
+      "text": "7.0"
+    }
+  ]
+}

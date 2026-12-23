@@ -1,0 +1,80 @@
+{
+  "versionCodeBefore": 1,
+  "versionCodeAfter": 2,
+  "allColumnsAndIdsPreserved": true,
+  "readOnlyFrameworkProbe": true,
+  "before": {
+    "version": 2,
+    "rows": [
+      {
+        "id": 1,
+        "ma_sv": "221A010953",
+        "ho_ten": "Nguyễn Văn A",
+        "lop": "CNTT K22",
+        "diem": 8.5,
+        "email": "a.nv@vhu.edu.vn"
+      },
+      {
+        "id": 2,
+        "ma_sv": "2201234568",
+        "ho_ten": "Trần Thị B",
+        "lop": "CNTT K22",
+        "diem": 7,
+        "email": "b.tt@vhu.edu.vn"
+      },
+      {
+        "id": 3,
+        "ma_sv": "2201234569",
+        "ho_ten": "Lê Văn C",
+        "lop": "CNTT K23",
+        "diem": 9.2,
+        "email": null
+      },
+      {
+        "id": 5,
+        "ma_sv": "992A010953",
+        "ho_ten": "Kiem Thu Da Sua",
+        "lop": "",
+        "diem": 8.5,
+        "email": null
+      }
+    ]
+  },
+  "after": {
+    "version": 2,
+    "rows": [
+      {
+        "id": 1,
+        "ma_sv": "221A010953",
+        "ho_ten": "Nguyễn Văn A",
+        "lop": "CNTT K22",
+        "diem": 8.5,
+        "email": "a.nv@vhu.edu.vn"
+      },
+      {
+        "id": 2,
+        "ma_sv": "2201234568",
+        "ho_ten": "Trần Thị B",
+        "lop": "CNTT K22",
+        "diem": 7,
+        "email": "b.tt@vhu.edu.vn"
+      },
+      {
+        "id": 3,
+        "ma_sv": "2201234569",
+        "ho_ten": "Lê Văn C",
+        "lop": "CNTT K23",
+        "diem": 9.2,
+        "email": null
+      },
+      {
+        "id": 5,
+        "ma_sv": "992A010953",
+        "ho_ten": "Kiem Thu Da Sua",
+        "lop": "",
+        "diem": 8.5,
+        "email": null
+      }
+    ]
+  }
+}

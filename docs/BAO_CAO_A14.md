@@ -23,16 +23,16 @@ Runner trực tiếp chọn FunctionalTest trên Medium Phone API 37.1 đạt **
 
 | # | Tình huống | Bằng chứng / phạm vi |
 |---|---|---|
-| 1 | Thêm hợp lệ | Đã gõ và thêm MSSV có chữ A trên release; XML có dòng trong RecyclerView |
-| 2 | Mã trùng | Có ca Espresso; xem kết quả runner debug |
-| 3 | Điểm sai kiểu | Unit test kiểm tra `tám`; Espresso kiểm tra 11. Chưa gõ chữ trên bàn phím số thực tế |
-| 4 | Sửa, tắt, mở lại | Đạt trên release: sửa tên, force-stop tiến trình và mở lại giữ tên mới |
-| 5 | Xóa và hoàn tác | Đạt trên Espresso debug và thao tác release: dòng biến mất rồi trở lại sau Hoàn tác |
-| 6 | Tìm tiếng Việt | Chưa xác nhận thao tác trên A14 |
-| 7 | Xoay khi lọc | Test recreate giữ nguyên truy vấn và danh sách rỗng đã lọc; chưa thay thế thao tác xoay vật lý |
-| 8 | Gần đầy bộ nhớ | Chưa dựng được điều kiện đầy đĩa; không đánh dấu đạt |
-| 9 | Release lặp ca 1–5 | Đã xác nhận 1, 4, 5 trên release; mã trùng và điểm lỗi đã có Espresso debug, chưa xác nhận riêng trên release |
-| 10 | Cài đè release | Đã install -r các bản release cùng khóa thành công; chưa đối chiếu đầy đủ dữ liệu trước/sau |
+| 1 | Thêm hợp lệ | Release v2 nhập/lưu `994A010953`, tên và điểm đúng |
+| 2 | Mã trùng | Release v2 chặn mã đã có, popup báo trùng, không thêm dòng |
+| 3 | Điểm sai kiểu | Release v2 chặn 11; paste `tám` bị bộ lọc từ chối và giữ số cũ. Unit test kiểm tra chuỗi `tám` tại validator; lượt thử điểm trống release chưa đủ căn cứ |
+| 4 | Sửa, tắt, mở lại | Release v2 sửa fixture rồi force-stop/mở lại giữ tên mới |
+| 5 | Xóa và hoàn tác | Release v2 xóa rồi Hoàn tác đưa fixture trở lại; dọn riêng fixture sau thử |
+| 6 | Tìm tiếng Việt | Release v2 tìm `Nguyễn`, chỉ hiện Nguyễn Văn A |
+| 7 | Xoay khi lọc | Xoay ngang thật trên release v2 giữ truy vấn có dấu và đúng kết quả |
+| 8 | Gần đầy bộ nhớ | AVD dữ liệu riêng thử khởi động nhưng offline, chưa chạy được ứng dụng trong điều kiện gần đầy; không đánh dấu đạt |
+| 9 | Release lặp ca 1–5 | Có ảnh/quan sát trên release v2 cho đủ 1–5; không dùng kết quả debug để thay |
+| 10 | Cài đè release | Cùng khóa, versionCode 1→2; probe chỉ đọc đối chiếu 4/4 dòng, mọi cột và ID giữ nguyên |
 
 ## Đóng gói và phần còn thiếu
 
@@ -41,3 +41,5 @@ Runner trực tiếp chọn FunctionalTest trên Medium Phone API 37.1 đạt **
 Không dùng chênh lệch kích thước debug/release làm phép đo trước/sau R8 vì hai biến thể còn khác cấu hình khác. Phần nâng cao của bài dùng Espresso.
 
 Minh chứng thao tác release: `ket_qua_thao_tac_release.txt`, ảnh danh sách và XML sau thêm trong `minh_chung/`. XML sau thêm thể hiện MSSV `992A010953`, tên `Kiem Thu Release` trong RecyclerView. Bản ghi sau thao tác sửa/hoàn tác mang tên `Kiem Thu Da Sua`.
+
+Phần trên giữ kết quả phiên release đầu. Kết quả cuối **versionCode 2 / 1.1**, bộ ảnh mới, probe framework và giới hạn ca gần đầy ở [kiểm thử release v2](KIEM_THU_RELEASE_V2.md). Probe là APK thử ký cùng khóa, không thêm vào APK sản phẩm. Không phát hiện lỗi logic mới trong các ca đã hoàn tất.

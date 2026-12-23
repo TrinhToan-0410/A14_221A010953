@@ -24,3 +24,7 @@ Khóa debug và release khác nhau. Chỉ cài đè được khi cùng applicati
 Chạy Debug trong Android Studio, đặt breakpoint ở `FormActivity.luu` sau dòng đọc dữ liệu và trong `ValidateUtil.kiemTraDiem`. Nhập `8,5`, bấm lưu; quan sát `maSv`, `hoTen`, `sDiem`, `diem`. Dùng Step Into để vào validator, Step Over để đi qua phép chuyển đổi, Evaluate Expression với `Double.parseDouble(sDiem.replace(',', '.'))`. Có thể đặt điều kiện `sDiem.equals("11")` để chỉ dừng ca sai.
 
 Chụp thật màn hình breakpoint đang dừng cùng cửa sổ Variables; không dùng ảnh minh họa thay bằng chứng. Lọc Logcat `tag:A14_221A010953`; log lỗi SQLite có Throwable và không ghi dữ liệu cá nhân nhập vào log.
+
+## Bản release 1.1
+
+VersionCode 2 đã dùng để thử cài đè bản 1 cùng khóa. Mã nguồn probe chỉ đọc CSDL, script build probe và bằng chứng theo đúng APK/mapping được mô tả tại [KIEM_THU_RELEASE_V2.md](KIEM_THU_RELEASE_V2.md). Khóa ký vẫn ở cục bộ; probe không được đóng gói trong app chính.

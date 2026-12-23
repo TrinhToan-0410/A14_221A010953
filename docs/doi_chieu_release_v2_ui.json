@@ -1,0 +1,22 @@
+{
+  "versionCodeBefore": 1,
+  "versionCodeAfter": 2,
+  "signedInstallReplace": true,
+  "vietnameseQuery": "Nguyễn",
+  "matchingName": "Nguyễn Văn A",
+  "filterSurvivesActualRotation": true,
+  "invalidGrade11FormRetained": true,
+  "duplicateFormRetained": true,
+  "nonnumericPasteRejectedByInputFilter": true,
+  "numericValueAfterRejectedPaste": "8.5",
+  "validCreate": true,
+  "editSurvivesForceStop": true,
+  "deleteUndoRestoresFixture": true,
+  "fixtureRemovedAfterTest": true,
+  "errorPopupScreenshotsVisuallyReviewed": true,
+  "snackbarTimeoutDuringUndoMs": 15000,
+  "previousTimeout": "null",
+  "timeoutRestored": true,
+  "emptyGradeValidationConfirmed": false,
+  "emptyGradeAttemptExcludedReason": "MSSV was inadvertently shortened; submission was rejected at code validation, not grade validation."
+}

@@ -1,6 +1,8 @@
 {
   "case": "A14 manual case 8 - storage nearly full",
   "confirmed": false,
+  "historicalAttempt": true,
+  "supersededBy": "DIEM_TRONG_VA_DUNG_LUONG.md",
   "isolatedAvd": "LTDD_A14_Storage",
   "requestedDataPartition": "1G",
   "requestedRamMb": 2048,

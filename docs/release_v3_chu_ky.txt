@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Trinh Thanh Toan, OU=INT421104, O=VHU, C=VN
+Signer #1 certificate SHA-256 digest: 86873a7ae8ae6dc964362323e6e2e3fa8dae54671ade641482a6e2305fa1c50c
+Signer #1 certificate SHA-1 digest: fdc408fea834b845c9243fda1f90894c541e2ff2
+Signer #1 certificate MD5 digest: 1a548c2784d93eb69fd2727ff38e12df
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 3072
+Signer #1 public key SHA-256 digest: 620985dde4bc650c6ec0c518bcf08d1a80f53fa5330d247753c1dcea15212c05
+Signer #1 public key SHA-1 digest: 59681f97eeddcd9b871136c50a4f88989716f9fd
+Signer #1 public key MD5 digest: a03b8df55f68863c71e693b0ef64123b

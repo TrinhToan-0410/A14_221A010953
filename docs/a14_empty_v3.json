@@ -1,0 +1,112 @@
+{
+  "mode": "empty",
+  "label": "a14_empty_v3",
+  "serial": "emulator-5556",
+  "avd": "LTDD_A14_Cases",
+  "storagePressureApplied": false,
+  "application": {
+    "case": "empty",
+    "versionCode": 3,
+    "before": [
+      {
+        "id": 1,
+        "ma_sv": "221A010953",
+        "ho_ten": "Nguyễn Văn A",
+        "lop": "CNTT K22",
+        "diem": 8.5,
+        "email": "a.nv@vhu.edu.vn"
+      },
+      {
+        "id": 2,
+        "ma_sv": "2201234568",
+        "ho_ten": "Trần Thị B",
+        "lop": "CNTT K22",
+        "diem": 7,
+        "email": "b.tt@vhu.edu.vn"
+      },
+      {
+        "id": 3,
+        "ma_sv": "2201234569",
+        "ho_ten": "Lê Văn C",
+        "lop": "CNTT K23",
+        "diem": 9.2,
+        "email": null
+      }
+    ],
+    "fieldsBefore": {
+      "edtMaSv": {
+        "text": "996A010953",
+        "error": null
+      },
+      "edtHoTen": {
+        "text": "Sinh Vien Kiem Thu",
+        "error": null
+      },
+      "edtLop": {
+        "text": "LAB",
+        "error": null
+      },
+      "edtDiem": {
+        "text": "",
+        "error": null
+      },
+      "edtEmail": {
+        "text": "case@example.com",
+        "error": null
+      }
+    },
+    "fieldsAfter": {
+      "edtMaSv": {
+        "text": "996A010953",
+        "error": null
+      },
+      "edtHoTen": {
+        "text": "Sinh Vien Kiem Thu",
+        "error": null
+      },
+      "edtLop": {
+        "text": "LAB",
+        "error": null
+      },
+      "edtDiem": {
+        "text": "",
+        "error": "Chưa nhập điểm"
+      },
+      "edtEmail": {
+        "text": "case@example.com",
+        "error": null
+      }
+    },
+    "after": [
+      {
+        "id": 1,
+        "ma_sv": "221A010953",
+        "ho_ten": "Nguyễn Văn A",
+        "lop": "CNTT K22",
+        "diem": 8.5,
+        "email": "a.nv@vhu.edu.vn"
+      },
+      {
+        "id": 2,
+        "ma_sv": "2201234568",
+        "ho_ten": "Trần Thị B",
+        "lop": "CNTT K22",
+        "diem": 7,
+        "email": "b.tt@vhu.edu.vn"
+      },
+      {
+        "id": 3,
+        "ma_sv": "2201234569",
+        "ho_ten": "Lê Văn C",
+        "lop": "CNTT K23",
+        "diem": 9.2,
+        "email": null
+      }
+    ],
+    "formFinishing": false,
+    "windowFocus": true,
+    "sameRows": true,
+    "inputRetained": true,
+    "passed": true
+  }
+}

@@ -18,8 +18,8 @@ android {
         applicationId = "vn.edu.vhu.ltdd.a14test"
         minSdk = 24
         targetSdk = 37
-        versionCode = 2
-        versionName = "1.1"
+        versionCode = 3
+        versionName = "1.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

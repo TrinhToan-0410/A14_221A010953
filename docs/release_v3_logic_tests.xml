@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="vn.edu.vhu.ltdd.a14test.LogicTest" tests="29" skipped="0" failures="0" errors="0" timestamp="2026-12-23T13:28:41.830Z" hostname="TRUETYY" time="0.143">
+  <properties/>
+  <testcase name="emailOptional" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.001"/>
+  <testcase name="studentNull" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.0"/>
+  <testcase name="classificationInvalid" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.01"/>
+  <testcase name="emailMalformed" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.001"/>
+  <testcase name="gradeInvalid" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.001"/>
+  <testcase name="percentEmpty" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.006"/>
+  <testcase name="percentThird" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.003"/>
+  <testcase name="weightedLength" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.002"/>
+  <testcase name="weightedNormal" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.003"/>
+  <testcase name="weightedNotOne" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.003"/>
+  <testcase name="nameSingle" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.002"/>
+  <testcase name="studentOwnId" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.001"/>
+  <testcase name="studentShort" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.001"/>
+  <testcase name="gradeBoundaries" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.01"/>
+  <testcase name="gradeComma" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.0"/>
+  <testcase name="weightedNegative" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.003"/>
+  <testcase name="nameVietnamese" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.001"/>
+  <testcase name="weightedNull" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.002"/>
+  <testcase name="weightedZero" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.003"/>
+  <testcase name="weightedEmpty" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.046"/>
+  <testcase name="weightedRound" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.0"/>
+  <testcase name="classificationBoundaries" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.001"/>
+  <testcase name="nameDigit" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.002"/>
+  <testcase name="emailValid" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.002"/>
+  <testcase name="countNull" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.001"/>
+  <testcase name="countPass" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.003"/>
+  <testcase name="weightedLargeFiniteWeights" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.001"/>
+  <testcase name="studentSymbols" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.002"/>
+  <testcase name="weightedNan" classname="vn.edu.vhu.ltdd.a14test.LogicTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

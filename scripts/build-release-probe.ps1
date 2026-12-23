@@ -7,9 +7,10 @@ $source=Join-Path $root 'test_support/release-probe'
 $tools=Join-Path $Sdk 'build-tools/36.1.0'
 $androidJar=Join-Path $Sdk 'platforms/android-37.0/android.jar'
 New-Item -ItemType Directory -Force -Path "$build/classes","$build/dex" | Out-Null
-& "$env:JAVA_HOME/bin/javac.exe" -source 8 -target 8 -classpath $androidJar -d "$build/classes" "$source/SnapshotProbe.java"
+& "$env:JAVA_HOME/bin/javac.exe" -encoding UTF-8 -source 8 -target 8 -classpath $androidJar -d "$build/classes" "$source/SnapshotProbe.java" "$source/ReleaseCasesProbe.java"
 if($LASTEXITCODE -ne 0){throw 'javac failed'}
-& "$tools/d8.bat" --lib $androidJar --output "$build/dex" "$build/classes/vn/edu/vhu/ltdd/a14test/releaseprobe/SnapshotProbe.class"
+$classFiles=@(Get-ChildItem -LiteralPath "$build/classes" -Recurse -Filter '*.class' | ForEach-Object {$_.FullName})
+& "$tools/d8.bat" --lib $androidJar --output "$build/dex" $classFiles
 if($LASTEXITCODE -ne 0){throw 'd8 failed'}
 & "$tools/aapt2.exe" link -I $androidJar --manifest "$source/AndroidManifest.xml" -o "$build/unsigned.apk"
 if($LASTEXITCODE -ne 0){throw 'aapt2 failed'}

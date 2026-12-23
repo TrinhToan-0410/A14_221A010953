@@ -1,5 +1,7 @@
 # A14 — kiểm thử release v2, 23/12/2026
 
+**Đã có kết quả tiếp nối:** hai ca điểm trống và đầy bộ nhớ đã khép trên release 1.2, có sửa lỗi báo nhầm trùng mã khi `SQLITE_FULL`. Xem [kết quả mới](DIEM_TRONG_VA_DUNG_LUONG.md). Nội dung bên dưới giữ phạm vi phiên release 1.1 trước đó.
+
 APK cuối: **versionCode 2, versionName 1.1**, cùng applicationId `vn.edu.vhu.ltdd.a14test` và khóa release với v1; R8 vẫn bật. [Build](release_v2_build.txt), [xác minh chữ ký](release_v2_chu_ky.txt), [SHA-256 APK/mapping](release_v2_metadata.json). APK ở `app/build/outputs/apk/release/app-release.apk`; mapping ở `app/build/outputs/mapping/release/mapping.txt`. Khóa và mật khẩu không đưa lên Git.
 
 ## Kết quả trên Medium Phone API 37.1
@@ -30,7 +32,7 @@ Lượt đầu điều khiển Hoàn tác bỏ lỡ SnackBar ngắn. Lượt cu�
 
 ## Probe đọc dữ liệu release
 
-`test_support/release-probe` dùng `android.app.Instrumentation`/SQLite framework để đọc snapshot, không phụ thuộc AndroidX/Kotlin bị R8 tối ưu trong APK release. APK probe được ký cùng khóa release để Android cho phép truy cập target; không thêm thành phần probe vào APK sản phẩm, không sửa DB và không xuất khóa ký.
+`SnapshotProbe` trong `test_support/release-probe` dùng `android.app.Instrumentation`/SQLite framework để đọc snapshot, không phụ thuộc AndroidX/Kotlin bị R8 tối ưu trong APK release. Runner snapshot được ký cùng khóa release để Android cho phép truy cập target; không thêm vào APK sản phẩm, không sửa DB và không xuất khóa ký. Runner tương tác mới `ReleaseCasesProbe` được mô tả riêng trong tài liệu tiếp nối.
 
 ```powershell
 ./scripts/build-release-probe.ps1 -Sdk D:/AndroidStudio/Sdk

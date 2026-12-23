@@ -1,0 +1,213 @@
+{
+  "mode": "storage",
+  "label": "a14_storage_v2_stress",
+  "serial": "emulator-5556",
+  "avd": "LTDD_A14_Cases",
+  "realStorage": true,
+  "beforeFill": {
+    "totalKiB": 10167132,
+    "usedKiB": 1228060,
+    "availableKiB": 8791616
+  },
+  "fillMethod": "Real fallocate extents plus bounded dd tail",
+  "afterPreallocation": {
+    "totalKiB": 10167132,
+    "usedKiB": 10003308,
+    "availableKiB": 16368
+  },
+  "fillOutput": "dd: /data/local/tmp/ltdd-a14-storage-tail.bin: write error: No space left on device\r\n16+0 records in\r\n15+1 records out\r\n16760832 bytes (16 M) copied, 0.021 s, 761 M/s\r\n",
+  "fillExit": 1,
+  "onFull": {
+    "totalKiB": 10167132,
+    "usedKiB": 10019676,
+    "availableKiB": 0
+  },
+  "afterFree": {
+    "totalKiB": 10167132,
+    "usedKiB": 1228068,
+    "availableKiB": 8791608
+  },
+  "application": {
+    "case": "storage",
+    "versionCode": 2,
+    "before": [
+      {
+        "id": 1,
+        "ma_sv": "221A010953",
+        "ho_ten": "Nguyễn Văn A",
+        "lop": "CNTT K22",
+        "diem": 8.5,
+        "email": "a.nv@vhu.edu.vn"
+      },
+      {
+        "id": 2,
+        "ma_sv": "2201234568",
+        "ho_ten": "Trần Thị B",
+        "lop": "CNTT K22",
+        "diem": 7,
+        "email": "b.tt@vhu.edu.vn"
+      },
+      {
+        "id": 3,
+        "ma_sv": "2201234569",
+        "ho_ten": "Lê Văn C",
+        "lop": "CNTT K23",
+        "diem": 9.2,
+        "email": null
+      }
+    ],
+    "fieldsBefore": {
+      "edtMaSv": {
+        "text": "996A010953",
+        "error": null
+      },
+      "edtHoTen": {
+        "text": {
+          "length": 5000,
+          "prefix": "Sinh ỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨ",
+          "suffix": "ỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨ"
+        },
+        "error": null
+      },
+      "edtLop": {
+        "text": {
+          "length": 5000,
+          "prefix": "ỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨ",
+          "suffix": "ỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨ"
+        },
+        "error": null
+      },
+      "edtDiem": {
+        "text": "8.5",
+        "error": null
+      },
+      "edtEmail": {
+        "text": {
+          "length": 4995,
+          "prefix": "ỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨ",
+          "suffix": "ỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨ@a.vn"
+        },
+        "error": null
+      }
+    },
+    "connectionPrimedUsingDuplicateValidation": true,
+    "storagePayloadClassChars": 5000,
+    "storagePayloadBytes": 44965,
+    "databaseBytesBefore": 24576,
+    "walBytesBefore": 0,
+    "journalBytesBefore": 0,
+    "availableBytesBeforeClick": 0,
+    "availableBytesAfterClick": 0,
+    "fieldsOnFull": {
+      "edtMaSv": {
+        "text": "996A010953",
+        "error": "Mã sinh viên này đã tồn tại"
+      },
+      "edtHoTen": {
+        "text": {
+          "length": 5000,
+          "prefix": "Sinh ỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨ",
+          "suffix": "ỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨ"
+        },
+        "error": null
+      },
+      "edtLop": {
+        "text": {
+          "length": 5000,
+          "prefix": "ỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨ",
+          "suffix": "ỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨ"
+        },
+        "error": null
+      },
+      "edtDiem": {
+        "text": "8.5",
+        "error": null
+      },
+      "edtEmail": {
+        "text": {
+          "length": 4995,
+          "prefix": "ỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨ",
+          "suffix": "ỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨ@a.vn"
+        },
+        "error": null
+      }
+    },
+    "rowsOnFull": [
+      {
+        "id": 1,
+        "ma_sv": "221A010953",
+        "ho_ten": "Nguyễn Văn A",
+        "lop": "CNTT K22",
+        "diem": 8.5,
+        "email": "a.nv@vhu.edu.vn"
+      },
+      {
+        "id": 2,
+        "ma_sv": "2201234568",
+        "ho_ten": "Trần Thị B",
+        "lop": "CNTT K22",
+        "diem": 7,
+        "email": "b.tt@vhu.edu.vn"
+      },
+      {
+        "id": 3,
+        "ma_sv": "2201234569",
+        "ho_ten": "Lê Văn C",
+        "lop": "CNTT K23",
+        "diem": 9.2,
+        "email": null
+      }
+    ],
+    "formRetained": true,
+    "fullErrorCorrect": false,
+    "noPartialWrite": true,
+    "afterRetry": [
+      {
+        "id": 1,
+        "ma_sv": "221A010953",
+        "ho_ten": "Nguyễn Văn A",
+        "lop": "CNTT K22",
+        "diem": 8.5,
+        "email": "a.nv@vhu.edu.vn"
+      },
+      {
+        "id": 2,
+        "ma_sv": "2201234568",
+        "ho_ten": "Trần Thị B",
+        "lop": "CNTT K22",
+        "diem": 7,
+        "email": "b.tt@vhu.edu.vn"
+      },
+      {
+        "id": 3,
+        "ma_sv": "2201234569",
+        "ho_ten": "Lê Văn C",
+        "lop": "CNTT K23",
+        "diem": 9.2,
+        "email": null
+      },
+      {
+        "id": 4,
+        "ma_sv": "996A010953",
+        "ho_ten": {
+          "length": 5000,
+          "prefix": "Sinh ỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨ",
+          "suffix": "ỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨ"
+        },
+        "lop": {
+          "length": 5000,
+          "prefix": "ỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨ",
+          "suffix": "ỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨ"
+        },
+        "diem": 8.5,
+        "email": {
+          "length": 4995,
+          "prefix": "ỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨ",
+          "suffix": "ỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨỨ@a.vn"
+        }
+      }
+    ],
+    "retrySaved": true,
+    "passed": false
+  }
+}

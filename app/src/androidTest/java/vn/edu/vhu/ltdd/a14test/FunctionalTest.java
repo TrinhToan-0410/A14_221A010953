@@ -7,6 +7,22 @@ import static androidx.test.espresso.matcher.ViewMatchers.*;
 import static androidx.test.espresso.assertion.ViewAssertions.matches;
 import static org.hamcrest.Matchers.notNullValue;
 public class FunctionalTest {
+ @Test public void emptyGradeKeepsValidFieldsAndDatabase() {
+  android.content.Context context=androidx.test.core.app.ApplicationProvider.getApplicationContext();
+  SinhVienDao dao=new SinhVienDao(context);int before=dao.dem();
+  try(ActivityScenario<FormActivity> scenario=ActivityScenario.launch(FormActivity.class)) {
+   onView(withId(R.id.edtMaSv)).perform(replaceText("995A010953"),closeSoftKeyboard());
+   onView(withId(R.id.edtHoTen)).perform(replaceText("Kiem Thu Diem Trong"),closeSoftKeyboard());
+   onView(withId(R.id.edtLop)).perform(replaceText("LAB"),closeSoftKeyboard());
+   onView(withId(R.id.edtEmail)).perform(replaceText("case@example.com"),closeSoftKeyboard());
+   onView(withId(R.id.edtDiem)).perform(replaceText(""),closeSoftKeyboard());
+   onView(withId(R.id.btnLuu)).perform(click());
+   onView(withId(R.id.edtDiem)).check(matches(hasErrorText("Chưa nhập điểm")));
+   onView(withId(R.id.edtMaSv)).check(matches(withText("995A010953")));
+   onView(withId(R.id.edtHoTen)).check(matches(withText("Kiem Thu Diem Trong")));
+   org.junit.Assert.assertEquals(before,dao.dem());
+  } finally {dao.dong();}
+ }
  @Test public void searchSurvivesRecreate() {
   try(ActivityScenario<MainActivity> s=ActivityScenario.launch(MainActivity.class)) {
    s.onActivity(a->{

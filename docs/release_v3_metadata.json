@@ -1,0 +1,13 @@
+{
+  "versionCode": 3,
+  "versionName": "1.2",
+  "package": "vn.edu.vhu.ltdd.a14test",
+  "r8": true,
+  "apkBytes": 1355398,
+  "apkSha256": "13d237cfa575a1f8a389304efe666feb71c219d50fb5f41d8d661bd0be0c299e",
+  "beforeV2ApkSha256": "39cd11295b4fcbdaa7ab15e65971a926da43a3476589ddd542b2a0e8d86ac0a8",
+  "mappingSha256": "1a4f80e205074ae27c9d7b44849e33fa48c1bd4484629e596086676fece39634",
+  "certificateSha256": "86873a7ae8ae6dc964362323e6e2e3fa8dae54671ade641482a6e2305fa1c50c",
+  "testedAvd": "LTDD_A14_Cases",
+  "systemImage": "android-37.1/google_apis_playstore_ps16k/x86_64"
+}

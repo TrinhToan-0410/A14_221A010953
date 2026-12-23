@@ -28,3 +28,7 @@ Chụp thật màn hình breakpoint đang dừng cùng cửa sổ Variables; kh�
 ## Bản release 1.1
 
 VersionCode 2 đã dùng để thử cài đè bản 1 cùng khóa. Mã nguồn probe chỉ đọc CSDL, script build probe và bằng chứng theo đúng APK/mapping được mô tả tại [KIEM_THU_RELEASE_V2.md](KIEM_THU_RELEASE_V2.md). Khóa ký vẫn ở cục bộ; probe không được đóng gói trong app chính.
+
+## Bản release 1.2
+
+VersionCode 3 sửa phân biệt lỗi ghi đầy đĩa với lỗi trùng mã. [Kiểm thử điểm trống/dung lượng](DIEM_TRONG_VA_DUNG_LUONG.md) có checksum và log theo đúng APK cuối. APK probe hiện có runner snapshot chỉ đọc và runner tương tác riêng để thử UI trên AVD dùng một lần; cả hai đều nằm ngoài APK sản phẩm.

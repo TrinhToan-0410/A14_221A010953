@@ -1,0 +1,13 @@
+{
+  "avd": "LTDD_A14_Cases",
+  "serial": "emulator-5556",
+  "primaryAvd": "Medium_Phone",
+  "primaryAvdStarted": false,
+  "primaryAvdDataModified": false,
+  "realDataPartitionFilled": true,
+  "mockedSQLiteFailure": false,
+  "fillerRemoved": true,
+  "availableKiBAfterTest": 8774404,
+  "fixtureStopped": true,
+  "fixtureDirectoriesRemoved": true
+}

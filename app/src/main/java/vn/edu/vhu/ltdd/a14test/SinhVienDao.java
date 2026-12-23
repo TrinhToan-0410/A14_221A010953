@@ -4,6 +4,7 @@ import android.content.ContentValues;
 import android.content.Context;
 import android.database.Cursor;
 import android.database.sqlite.SQLiteDatabase;
+import android.database.sqlite.SQLiteConstraintException;
 import android.text.TextUtils;
  
 import java.util.ArrayList;
@@ -36,12 +37,18 @@ public class SinhVienDao {
     /**
      * Thêm một sinh viên.
      * @return id SQLite vừa cấp, hoặc -1 nếu vi phạm ràng buộc (trùng ma_sv).
+     * @throws android.database.sqlite.SQLiteException khi lỗi ghi/đầy đĩa;
+     *         không đổi các lỗi này thành lỗi trùng mã.
      */
     public long themMoi(SinhVien sv) {
         SQLiteDatabase db = helper.getWritableDatabase();
-        long id = db.insert(DbHelper.TABLE, null, toContentValues(sv));
-        if (id != -1) sv.setId(id);
-        return id;
+        try {
+            long id = db.insertOrThrow(DbHelper.TABLE, null, toContentValues(sv));
+            sv.setId(id);
+            return id;
+        } catch (SQLiteConstraintException constraint) {
+            return -1;
+        }
     }
  
     // ------------------------------------------------------------------ READ
